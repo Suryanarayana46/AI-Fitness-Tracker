@@ -1,0 +1,4 @@
+project_id = "lxehwbvcnkembntldokr"
+
+[functions.ai-coach]
+verify_jwt = false
